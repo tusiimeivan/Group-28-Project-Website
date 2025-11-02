@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    line-height: 1.5;
+    font-family: 'Trebuchet MS';
+    box-sizing: border-box;
+    text-align: center;
+    background-color: lightyellow;
+
+}
+.Videos .Vido{
+    margin-left: 30px;
+    margin-top: 30px;
+}
+section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+.logot{
+    margin-bottom: 2px;
+    background-color: aquamarine;
+}
+.logo img{
+    margin-top: 6px;
+    margin-left:6px;
+    width: 100px;
+    height: 100px;
+    border-radius: 80px;
+}
+.logo{
+    width: 1px;
+}
+a{
+    text-decoration: none;
+    border: 1px solid rgb(17, 15, 15);
+    color: lightyellow;
+    padding: 4px;
+    font-size: bold;
+    margin-right: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: darkslateblue;
+    font-weight: bold;
+    border-radius: 20px;
+
+}
+.btn{
+    text-align: centre;
+    width: 40%;
+    background: aquamarine;
+}
+.text {
+    width: 40%;
+    margin-left: 50px;
+    background: transparent;
+}
+.text h1{
+    background-color: aquamarine;
+    font-size: xx-large;
+    font-weight: bold;
+    
+}
+.text h3{
+    background-color: aquamarine;
+}
+.welcome,.explore{
+    display: block;
+}
+.explore h2,h3{
+    margin: 10px;
+}
+.explore img{
+    border-radius: 15px;
+}
+
+
+
+footer{
+    width: 100%;
+
+}
+footer h3{
+    text-align: center;
+    background: black;
+    color: white;
+    padding: 30px ;
+    position: sticky;
+}
+
+.teamu{
+    display: block;
+    width: 95%;
+    margin: 0 auto;
+}
+.conta {
+    display: block;
+    text-align: left;
+}
+.starter{
+    margin-top: 20px;
+    color: darkslateblue;
+}
+.inquire{
+    color: darkslateblue;
+    margin-right: 900px;
+}
+h2{
+    color: darkslateblue;
+}
+.listi ul,li,ol{
+    text-align: left;
+    margin-left: 20px;
+    padding-bottom: 20px;
+}
+.about{
+    text-align: left;
+    margin-left: 50px;
+    margin-bottom: 20px;
+}
+.ln{
+    padding: 10px;
+    margin: 20px;
+}
+.ms{
+    padding: 20px;
+    font-size: 20px;
+}
+
+
+
+/* Media Queries for Responsive Design */
+
+/* For tablets and smaller devices */
+@media screen and (max-width: 1024px) {
+    .logot {
+        flex-direction: column;
+        padding: 10px;
+        display: flex;
+    }
+    
+    .logo, .text, .btn {
+        width: 100%;
+        margin: 10px 0;
+        text-align: center;
+    }
+    
+    .text {
+        margin-left: 0;
+    }
+    
+    .btn {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .btn a {
+        margin: 5px;
+        padding: 8px 12px;
+    }
+    
+    .inquire {
+        margin-right: 0;
+    }
+}
+
+/* For mobile phones */
+@media screen and (max-width: 768px) {
+    .text h1 {
+        font-size: x-large;
+    }
+    
+    .text h3 {
+        font-size: medium;
+    }
+    
+    .btn {
+        flex-direction: column;
+        align-items: center;
+        display: flex;
+    }
+    
+    .btn a {
+        width: 90%;
+        margin: 5px 0;
+        padding: 5px;
+    }
+    
+    .welcome h1 {
+        font-size: x-large;
+        padding: 0 10px;
+    }
+    
+    .welcome p {
+        padding: 0 15px;
+    }
+    
+    .explore h2, .explore h3 {
+        padding: 0 10px;
+    }
+    
+    .explore img {
+        width: 100%;
+        margin: 0 auto;
+    }
+    
+    .Videos .Vido {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    .Videos .Vido video {
+        width: 100%;
+        height: auto;
+    }
+    
+    .about {
+        margin-left: 20px;
+    }
+    
+    footer h3 {
+        padding: 20px 10px;
+        font-size: medium;
+    }
+}
+
+/* For very small screens */
+@media screen and (max-width: 480px) {
+    .logo img {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .text h1 {
+        font-size: large;
+    }
+    
+    .text h3 {
+        font-size: small;
+    }
+    
+    .welcome h1 {
+        font-size: large;
+    }
+    
+    .explore h2 {
+        font-size: large;
+    }
+    
+    .explore h3 {
+        font-size: medium;
+    }
+    
+    .btn a {
+        font-size: small;
+    }
+    
+    footer h3 {
+        font-size: small;
+    }
+}
